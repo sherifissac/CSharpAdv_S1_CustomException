@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpAdv_S1_CustomException", "CSharpAdv_S1_CustomException.csproj", "{03DFA872-01D4-414D-9CA1-18FC66DD3E00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{03DFA872-01D4-414D-9CA1-18FC66DD3E00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03DFA872-01D4-414D-9CA1-18FC66DD3E00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03DFA872-01D4-414D-9CA1-18FC66DD3E00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03DFA872-01D4-414D-9CA1-18FC66DD3E00}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D4402852-8074-4251-9D9C-5D54E1ADC6CC}
+	EndGlobalSection
+EndGlobal
